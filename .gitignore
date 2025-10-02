@@ -1,0 +1,32 @@
+# Maven target folder
+target/
+
+# IDE specific files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.swp
+
+# Java compiled files
+*.jar
+*.war
+*.ear
+
+# Environment files
+*.env
+
+# Ignore MySQL credentials if you keep them locally
+application.properties

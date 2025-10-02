@@ -1,0 +1,6 @@
+FROM dockerfile/java:oracle-java8
+
+ADD JDBCEmployeeApp.jar /opt/JDBCEmployeeApp/
+EXPOSE 8080
+WORKDIR /opt/JDBCEmployeeApp/
+CMD ["java", "-Xms512m", "-Xmx1g", "-jar", "JDBCEmployeeApp.jar"]
